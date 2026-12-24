@@ -312,7 +312,7 @@ class PathfindingGUI:
         self.selected_heuristic = Heuristic.MANHATTAN
         
         self.create_ui()
-        
+        #function to create ui and other functions
     def create_ui(self):
         """Create user interface"""
         # Top control panel
@@ -644,7 +644,7 @@ Density: {self.obstacle_density:.1%}
         self.metrics_text.delete(1.0, tk.END)
         self.metrics_text.config(state=tk.DISABLED)
 
-# ==================== MAIN PROGRAM ====================
+#  MAIN PROGRAM 
 
 if __name__ == "__main__":
     root = tk.Tk()
