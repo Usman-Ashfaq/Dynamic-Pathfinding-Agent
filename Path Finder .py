@@ -281,7 +281,7 @@ class PathfindingAgent:
         
         return True
 
-# ==================== GUI APPLICATION ====================
+#  GUI APPLICATION 
 
 class PathfindingGUI:
     """Tkinter-based GUI for the pathfinding agent"""
@@ -371,13 +371,13 @@ class PathfindingGUI:
         tool_frame = ttk.LabelFrame(self.root, text="Editing Tools", padding=5)
         tool_frame.pack(side=tk.TOP, fill=tk.X, padx=5, pady=5)
         
-        ttk.Button(tool_frame, text="🟢 Set Start", 
+        ttk.Button(tool_frame, text="Set Start", 
                   command=lambda: self.select_tool("start")).pack(side=tk.LEFT, padx=5)
-        ttk.Button(tool_frame, text="🔴 Set Goal", 
+        ttk.Button(tool_frame, text="Set Goal", 
                   command=lambda: self.select_tool("goal")).pack(side=tk.LEFT, padx=5)
-        ttk.Button(tool_frame, text="⬛ Place Wall", 
+        ttk.Button(tool_frame, text="Place Wall", 
                   command=lambda: self.select_tool("wall")).pack(side=tk.LEFT, padx=5)
-        ttk.Button(tool_frame, text="🗑️ Erase", 
+        ttk.Button(tool_frame, text="Erase", 
                   command=lambda: self.select_tool("erase")).pack(side=tk.LEFT, padx=5)
         
         self.tool_label = ttk.Label(tool_frame, text=f"Selected: {self.selected_tool}")
