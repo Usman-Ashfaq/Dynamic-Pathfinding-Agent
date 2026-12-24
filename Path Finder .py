@@ -32,7 +32,8 @@ class NodeState(Enum):
     VISITED = "visited"
     PATH = "path"
     CURRENT = "current"
-
+    
+#using decorator
 @dataclass
 class Node:
     """Represents a node in the grid"""
